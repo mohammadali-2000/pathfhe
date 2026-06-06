@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.env
+temp/artifacts/
+temp/cache/
+temp/typechain-types/
+cipherlab/contracts/node_modules/
+cipherlab/node_modules/
+.DS_Store
