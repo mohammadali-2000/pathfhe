@@ -85,7 +85,7 @@ export function PathFHEProvider({ children }: { children: ReactNode }) {
           try {
             const { FhenixClient } = await import("fhenixjs");
             const fhenixClient = new FhenixClient({ provider: provider as any });
-            const permit = await fhenixClient.generatePermit(CONTRACT_ADDRESS, provider, signer);
+            const permit = await fhenixClient.generatePermit(CONTRACT_ADDRESS, provider as any, signer);
             console.log("Real permit generated:", permit);
           } catch (fhenixErr) {
              console.error("Fhenix permit generation failed:", fhenixErr);
